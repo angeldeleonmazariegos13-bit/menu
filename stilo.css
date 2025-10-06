@@ -1,0 +1,93 @@
+/* ----- Colores principales ----- */
+:root {
+  --fondo-superior: #004c4c;
+  --fondo-inferior: #017272;
+  --tarjeta: #035b5b;
+  --texto: #ffffff;
+}
+
+/* ----- Estilos generales ----- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(to bottom, var(--fondo-superior), var(--fondo-inferior));
+  color: var(--texto);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 40px 15px;
+}
+
+/* ----- Contenedor principal ----- */
+.container {
+  width: 100%;
+  max-width: 450px;
+  text-align: center;
+}
+
+/* ----- Encabezado ----- */
+header {
+  margin-bottom: 30px;
+}
+
+header h1 {
+  font-family: 'Pacifico', cursive;
+  font-size: 38px;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 14px;
+  color: #d0f1f1;
+  line-height: 1.5em;
+}
+
+header .marca {
+  font-family: 'Pacifico', cursive;
+  color: #aef7f7;
+  font-size: 18px;
+  margin: 8px 0;
+}
+
+/* ----- Sección del menú ----- */
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* ----- Tarjetas ----- */
+.card {
+  background-color: var(--tarjeta);
+  border-radius: 14px;
+  padding: 16px 18px;
+  text-align: left;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+}
+
+.card h3 {
+  font-size: 17px;
+  margin-bottom: 4px;
+}
+
+.card p {
+  font-size: 13px;
+  color: #baf2f2;
+}
+
+/* ----- Ajuste para pantallas grandes ----- */
+@media (min-width: 700px) {
+  .container {
+    max-width: 700px;
+  }
+
+  header h1 {
+    font-size: 50px;
+  }
+}
